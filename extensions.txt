@@ -1,0 +1,13 @@
+anthropic.claude-code
+bierner.markdown-preview-github-styles
+christian-kohler.path-intellisense
+formulahendry.auto-rename-tag
+mechatroner.rainbow-csv
+mosapride.zenkaku
+ms-ceintl.vscode-language-pack-ja
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-python-envs
+ms-vscode.powershell
+shardulm94.trailing-spaces
+yzhang.markdown-all-in-one

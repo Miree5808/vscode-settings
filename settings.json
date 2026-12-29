@@ -1,0 +1,104 @@
+{
+  // ---------- 画面・レイアウト ----------
+  "window.zoomLevel": -1,
+  "window.menuBarVisibility": "compact",
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  "workbench.activityBar.location": "top",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.browser.showInTitleBar": false,
+  "workbench.iconTheme": null,
+  "workbench.startupEditor": "none",
+  "update.showReleaseNotes": false,
+
+  // ---------- エディタ ----------
+  "editor.minimap.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  // 日本語文書で単語移動を使うため、助詞や読点、括弧を区切り文字として指定する
+  "editor.wordSeparators": "./\\()\"'-:,.;<>~!@#$%^&*|+=[]{}`~?　、。「」【】『』（）！？てにをはがのともへでや",
+
+  // ---------- エクスプローラー ----------
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmPasteNative": false,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
+  },
+
+  // ---------- ターミナル ----------
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": "C:\\WINDOWS\\System32\\cmd.exe",
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+      "args": [
+        "--login",
+        "-i"
+      ]
+    }
+  },
+  "terminal.integrated.shellIntegration.enabled": false,
+  "terminal.integrated.suggest.enabled": false,
+  "powershell.powerShellDefaultVersion": "Windows PowerShell (x64)",
+
+  // ---------- Python・Git ----------
+  "python.terminal.activateEnvironment": false,
+  "git.suggestSmartCommit": false,
+
+  // ---------- チャット ----------
+  "chat.agent.enabled": false,
+  "chat.viewSessions.orientation": "stacked",
+  "chat.implicitContext.includeActiveEditor": false,
+  "chat.implicitContext.suggestedContext": false,
+  "chat.editor.workingSet.enabled": false,
+  "chat.editing.explainChanges.enabled": true,
+  "chat.agentHost.multipleChatProviders.enabled": true,
+  "chat.customizations.copilotConnectors.suggestions.enabled": true,
+  "chat.customizations.mcpServerMigration.enabled": true,
+
+  // ---------- GitHub Copilot・JS/TS の AI 機能 ----------
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "instructions": false,
+  },
+  "github.copilot.nextEditSuggestions.eagerness": "medium",
+  "github.copilot.chat.languageContext.fix.typescript.enabled": true,
+  "github.copilot.chat.languageContext.inline.typescript.enabled": true,
+  "jsts-chat-features.skills.typescriptBuildReferences.enabled": true,
+  "jsts-chat-features.skills.typescriptPublishTypes.enabled": true,
+  "jsts-chat-features.skills.typescriptStrict.enabled": true,
+
+  // ---------- Claude Code ----------
+  "claudeCode.newLook": true,
+  "claudeCode.hideOnboarding": true,
+  "claudeCode.attachOpenFile": false,
+  "claudeCode.attachSelection": false,
+
+  // ---------- セキュリティ・拡張機能 ----------
+  "security.workspace.trust.enabled": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "extensions.ignoreRecommendations": true
+}
