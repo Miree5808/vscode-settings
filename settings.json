@@ -82,7 +82,7 @@
     "plaintext": false,
     "markdown": false,
     "scminput": false,
-    "instructions": false,
+    "instructions": false
   },
   "github.copilot.nextEditSuggestions.eagerness": "medium",
   "github.copilot.chat.languageContext.fix.typescript.enabled": true,
